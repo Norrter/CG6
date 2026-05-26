@@ -1,0 +1,28 @@
+﻿  CompGraph.cpp
+     Создается библиотека C:\Users\marti\Desktop\Graph5-main\x64\Debug\CompGraph.lib и объект C:\Users\marti\Desktop\Graph5-main\x64\Debug\CompGraph.exp
+LINK : warning LNK4098: библиотека по умолчанию "MSVCRT" конфликтует с использованием других библиотек; используйте /NODEFAULTLIB:library
+LINK : warning LNK4217: Символ "glewInit", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewBindBuffer", определенный в "glew.obj", импортирован "CompGraph.obj" в функции ""private: void __cdecl Mesh::setupMesh(void)" (?setupMesh@Mesh@@AEAAXXZ)".
+LINK : warning LNK4217: Символ "__glewBufferData", определенный в "glew.obj", импортирован "CompGraph.obj" в функции ""private: void __cdecl Mesh::setupMesh(void)" (?setupMesh@Mesh@@AEAAXXZ)".
+LINK : warning LNK4217: Символ "__glewGenBuffers", определенный в "glew.obj", импортирован "CompGraph.obj" в функции ""private: void __cdecl Mesh::setupMesh(void)" (?setupMesh@Mesh@@AEAAXXZ)".
+LINK : warning LNK4217: Символ "__glewAttachShader", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewCompileShader", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewCreateProgram", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewCreateShader", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewDeleteProgram", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewDeleteShader", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewEnableVertexAttribArray", определенный в "glew.obj", импортирован "CompGraph.obj" в функции ""private: void __cdecl Mesh::setupMesh(void)" (?setupMesh@Mesh@@AEAAXXZ)".
+LINK : warning LNK4217: Символ "__glewGetUniformLocation", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewLinkProgram", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewShaderSource", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewUniform1f", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewUniform3f", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewUniform3fv", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewUniformMatrix3fv", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewUniformMatrix4fv", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewUseProgram", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+LINK : warning LNK4217: Символ "__glewVertexAttribPointer", определенный в "glew.obj", импортирован "CompGraph.obj" в функции ""private: void __cdecl Mesh::setupMesh(void)" (?setupMesh@Mesh@@AEAAXXZ)".
+LINK : warning LNK4217: Символ "__glewBindVertexArray", определенный в "glew.obj", импортирован "CompGraph.obj" в функции ""public: void __cdecl Mesh::Draw(unsigned int)" (?Draw@Mesh@@QEAAXI@Z)".
+LINK : warning LNK4217: Символ "__glewGenVertexArrays", определенный в "glew.obj", импортирован "CompGraph.obj" в функции ""private: void __cdecl Mesh::setupMesh(void)" (?setupMesh@Mesh@@AEAAXXZ)".
+LINK : warning LNK4217: Символ "glewExperimental", определенный в "glew.obj", импортирован "CompGraph.obj" в функции "main".
+  CompGraph.vcxproj -> C:\Users\marti\Desktop\Graph5-main\x64\Debug\CompGraph.exe
